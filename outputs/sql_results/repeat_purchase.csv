@@ -1,0 +1,5 @@
+order_bucket,customers,customer_share_pct,gmv,gmv_share_pct
+1 order,2754,23.91,11040632.2,5.03
+2 orders,2081,18.07,17399872.1,7.93
+3-5 orders,3675,31.91,55474669.8,25.28
+6+ orders,3006,26.1,135512371.05,61.76

@@ -1,0 +1,17 @@
+order_quarter,courier_partner,payment_type,orders,cancellation_rate_pct
+2024-Q2,Courier_A,COD,258,5.43
+2024-Q2,Courier_A,Prepaid,626,4.63
+2024-Q2,Courier_B,COD,235,6.81
+2024-Q2,Courier_B,Prepaid,546,4.58
+2024-Q3,Courier_A,COD,133,11.28
+2024-Q3,Courier_A,Prepaid,290,3.79
+2024-Q3,Courier_B,COD,104,9.62
+2024-Q3,Courier_B,Prepaid,211,4.74
+2024-Q3,Courier_C,COD,357,35.85
+2024-Q3,Courier_C,Prepaid,858,13.4
+2024-Q4,Courier_A,COD,352,9.09
+2024-Q4,Courier_A,Prepaid,856,5.14
+2024-Q4,Courier_B,COD,288,9.03
+2024-Q4,Courier_B,Prepaid,689,5.95
+2024-Q4,Courier_C,COD,105,40.0
+2024-Q4,Courier_C,Prepaid,282,10.99

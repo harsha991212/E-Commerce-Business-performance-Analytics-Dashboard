@@ -1,0 +1,6 @@
+payment_method,orders,order_share_pct,gmv,aov,cancellation_rate_pct
+UPI,17616,32.07,70066019.7,3977.41,5.34
+Cash on Delivery,15993,29.11,64182617.35,4013.17,9.66
+Credit/Debit Card,11579,21.08,46108257.0,3982.06,5.41
+Net Banking,5080,9.25,19531474.8,3844.78,5.26
+Wallet,4669,8.5,19539176.3,4184.87,4.93

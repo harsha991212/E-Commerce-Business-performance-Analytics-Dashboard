@@ -1,0 +1,4 @@
+courier_partner,orders,avg_delivery_days,cancellation_rate_pct
+Courier_A,29380,4.0,6.07
+Courier_B,23955,4.01,6.3
+Courier_C,1602,8.45,19.73

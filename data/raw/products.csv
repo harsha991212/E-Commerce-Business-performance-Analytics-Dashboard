@@ -1,0 +1,451 @@
+product_id,product_name,category,sub_category,list_price,unit_cost
+P0001,Smartphones ELE-001,Electronics,Smartphones,13399.0,10259.36
+P0002,Headphones ELE-002,Electronics,Headphones,3199.0,2583.68
+P0003,Laptops ELE-003,Electronics,Laptops,19199.0,16338.88
+P0004,Smartwatches ELE-004,Electronics,Smartwatches,9699.0,8198.87
+P0005,Accessories ELE-005,Electronics,Accessories,699.0,584.91
+P0006,Smartphones ELE-006,Electronics,Smartphones,31599.0,24650.81
+P0007,Headphones ELE-007,Electronics,Headphones,12699.0,10086.85
+P0008,Laptops ELE-008,Electronics,Laptops,14099.0,10889.79
+P0009,Smartwatches ELE-009,Electronics,Smartwatches,899.0,734.56
+P0010,Accessories ELE-010,Electronics,Accessories,3399.0,2697.64
+P0011,Smartphones ELE-011,Electronics,Smartphones,2399.0,1859.17
+P0012,Headphones ELE-012,Electronics,Headphones,25599.0,20795.96
+P0013,Laptops ELE-013,Electronics,Laptops,7699.0,6018.53
+P0014,Smartwatches ELE-014,Electronics,Smartwatches,16499.0,13636.04
+P0015,Accessories ELE-015,Electronics,Accessories,3299.0,2687.11
+P0016,Smartphones ELE-016,Electronics,Smartphones,1299.0,1059.04
+P0017,Headphones ELE-017,Electronics,Headphones,5299.0,4492.67
+P0018,Laptops ELE-018,Electronics,Laptops,699.0,545.58
+P0019,Smartwatches ELE-019,Electronics,Smartwatches,16799.0,13754.62
+P0020,Accessories ELE-020,Electronics,Accessories,7299.0,5835.55
+P0021,Smartphones ELE-021,Electronics,Smartphones,12499.0,9758.85
+P0022,Headphones ELE-022,Electronics,Headphones,2299.0,1798.14
+P0023,Laptops ELE-023,Electronics,Laptops,30899.0,23896.81
+P0024,Smartwatches ELE-024,Electronics,Smartwatches,22199.0,17846.65
+P0025,Accessories ELE-025,Electronics,Accessories,13599.0,11109.46
+P0026,Smartphones ELE-026,Electronics,Smartphones,1099.0,882.7
+P0027,Headphones ELE-027,Electronics,Headphones,3599.0,3122.11
+P0028,Laptops ELE-028,Electronics,Laptops,599.0,513.87
+P0029,Smartwatches ELE-029,Electronics,Smartwatches,999.0,852.06
+P0030,Accessories ELE-030,Electronics,Accessories,9099.0,7642.16
+P0031,Smartphones ELE-031,Electronics,Smartphones,11799.0,9250.52
+P0032,Headphones ELE-032,Electronics,Headphones,30499.0,25503.85
+P0033,Laptops ELE-033,Electronics,Laptops,1999.0,1629.44
+P0034,Smartwatches ELE-034,Electronics,Smartwatches,2399.0,1794.53
+P0035,Accessories ELE-035,Electronics,Accessories,3699.0,3011.91
+P0036,Smartphones ELE-036,Electronics,Smartphones,1099.0,846.78
+P0037,Headphones ELE-037,Electronics,Headphones,899.0,752.77
+P0038,Laptops ELE-038,Electronics,Laptops,3799.0,3070.42
+P0039,Smartwatches ELE-039,Electronics,Smartwatches,1299.0,1088.56
+P0040,Accessories ELE-040,Electronics,Accessories,8599.0,6995.81
+P0041,Smartphones ELE-041,Electronics,Smartphones,3199.0,2451.67
+P0042,Headphones ELE-042,Electronics,Headphones,17199.0,14947.53
+P0043,Laptops ELE-043,Electronics,Laptops,9799.0,7668.92
+P0044,Smartwatches ELE-044,Electronics,Smartwatches,1899.0,1501.14
+P0045,Accessories ELE-045,Electronics,Accessories,17199.0,14167.95
+P0046,Smartphones ELE-046,Electronics,Smartphones,15299.0,13124.13
+P0047,Headphones ELE-047,Electronics,Headphones,2599.0,2071.7
+P0048,Laptops ELE-048,Electronics,Laptops,1699.0,1395.18
+P0049,Smartwatches ELE-049,Electronics,Smartwatches,9099.0,7194.52
+P0050,Accessories ELE-050,Electronics,Accessories,899.0,718.41
+P0051,Smartphones ELE-051,Electronics,Smartphones,1199.0,882.38
+P0052,Headphones ELE-052,Electronics,Headphones,499.0,403.98
+P0053,Laptops ELE-053,Electronics,Laptops,14099.0,11856.41
+P0054,Smartwatches ELE-054,Electronics,Smartwatches,8399.0,6658.97
+P0055,Accessories ELE-055,Electronics,Accessories,9999.0,7911.21
+P0056,Smartphones ELE-056,Electronics,Smartphones,13799.0,10288.98
+P0057,Headphones ELE-057,Electronics,Headphones,3499.0,2682.32
+P0058,Laptops ELE-058,Electronics,Laptops,5599.0,4399.28
+P0059,Smartwatches ELE-059,Electronics,Smartwatches,899.0,666.58
+P0060,Accessories ELE-060,Electronics,Accessories,799.0,677.19
+P0061,Smartphones ELE-061,Electronics,Smartphones,8499.0,7016.69
+P0062,Headphones ELE-062,Electronics,Headphones,3699.0,3096.3
+P0063,Laptops ELE-063,Electronics,Laptops,5499.0,4484.94
+P0064,Smartwatches ELE-064,Electronics,Smartwatches,12899.0,11029.51
+P0065,Accessories ELE-065,Electronics,Accessories,7399.0,5731.22
+P0066,Smartphones ELE-066,Electronics,Smartphones,5199.0,4205.41
+P0067,Headphones ELE-067,Electronics,Headphones,5399.0,4636.84
+P0068,Laptops ELE-068,Electronics,Laptops,1799.0,1512.28
+P0069,Smartwatches ELE-069,Electronics,Smartwatches,599.0,471.69
+P0070,Accessories ELE-070,Electronics,Accessories,3199.0,2451.95
+P0071,Men's Wear FAS-001,Fashion,Men's Wear,1099.0,608.59
+P0072,Women's Wear FAS-002,Fashion,Women's Wear,1099.0,681.72
+P0073,Footwear FAS-003,Fashion,Footwear,3399.0,2068.91
+P0074,Bags FAS-004,Fashion,Bags,1299.0,603.81
+P0075,Kids Wear FAS-005,Fashion,Kids Wear,999.0,600.9
+P0076,Men's Wear FAS-006,Fashion,Men's Wear,599.0,355.73
+P0077,Women's Wear FAS-007,Fashion,Women's Wear,699.0,333.09
+P0078,Footwear FAS-008,Fashion,Footwear,1199.0,520.12
+P0079,Bags FAS-009,Fashion,Bags,899.0,536.58
+P0080,Kids Wear FAS-010,Fashion,Kids Wear,299.0,168.85
+P0081,Men's Wear FAS-011,Fashion,Men's Wear,2499.0,1340.31
+P0082,Women's Wear FAS-012,Fashion,Women's Wear,3099.0,1490.16
+P0083,Footwear FAS-013,Fashion,Footwear,399.0,235.2
+P0084,Bags FAS-014,Fashion,Bags,1299.0,727.19
+P0085,Kids Wear FAS-015,Fashion,Kids Wear,399.0,207.04
+P0086,Men's Wear FAS-016,Fashion,Men's Wear,1699.0,904.9
+P0087,Women's Wear FAS-017,Fashion,Women's Wear,599.0,338.46
+P0088,Footwear FAS-018,Fashion,Footwear,1699.0,943.54
+P0089,Bags FAS-019,Fashion,Bags,1999.0,1209.39
+P0090,Kids Wear FAS-020,Fashion,Kids Wear,2199.0,1230.4
+P0091,Men's Wear FAS-021,Fashion,Men's Wear,399.0,223.7
+P0092,Women's Wear FAS-022,Fashion,Women's Wear,3199.0,1729.74
+P0093,Footwear FAS-023,Fashion,Footwear,499.0,285.53
+P0094,Bags FAS-024,Fashion,Bags,299.0,158.81
+P0095,Kids Wear FAS-025,Fashion,Kids Wear,1299.0,661.83
+P0096,Men's Wear FAS-026,Fashion,Men's Wear,799.0,434.48
+P0097,Women's Wear FAS-027,Fashion,Women's Wear,2599.0,1392.88
+P0098,Footwear FAS-028,Fashion,Footwear,2399.0,1314.35
+P0099,Bags FAS-029,Fashion,Bags,699.0,384.45
+P0100,Kids Wear FAS-030,Fashion,Kids Wear,3499.0,2025.44
+P0101,Men's Wear FAS-031,Fashion,Men's Wear,599.0,321.87
+P0102,Women's Wear FAS-032,Fashion,Women's Wear,1099.0,608.73
+P0103,Footwear FAS-033,Fashion,Footwear,599.0,279.3
+P0104,Bags FAS-034,Fashion,Bags,3399.0,1655.54
+P0105,Kids Wear FAS-035,Fashion,Kids Wear,499.0,266.75
+P0106,Men's Wear FAS-036,Fashion,Men's Wear,299.0,173.58
+P0107,Women's Wear FAS-037,Fashion,Women's Wear,899.0,534.45
+P0108,Footwear FAS-038,Fashion,Footwear,3899.0,1958.68
+P0109,Bags FAS-039,Fashion,Bags,2999.0,1617.93
+P0110,Kids Wear FAS-040,Fashion,Kids Wear,2099.0,1114.14
+P0111,Men's Wear FAS-041,Fashion,Men's Wear,2999.0,1858.73
+P0112,Women's Wear FAS-042,Fashion,Women's Wear,2999.0,1538.19
+P0113,Footwear FAS-043,Fashion,Footwear,1099.0,584.47
+P0114,Bags FAS-044,Fashion,Bags,699.0,415.5
+P0115,Kids Wear FAS-045,Fashion,Kids Wear,2199.0,1250.93
+P0116,Men's Wear FAS-046,Fashion,Men's Wear,1699.0,916.53
+P0117,Women's Wear FAS-047,Fashion,Women's Wear,799.0,437.77
+P0118,Footwear FAS-048,Fashion,Footwear,399.0,224.11
+P0119,Bags FAS-049,Fashion,Bags,2099.0,1163.14
+P0120,Kids Wear FAS-050,Fashion,Kids Wear,599.0,335.49
+P0121,Men's Wear FAS-051,Fashion,Men's Wear,3399.0,1848.71
+P0122,Women's Wear FAS-052,Fashion,Women's Wear,599.0,294.19
+P0123,Footwear FAS-053,Fashion,Footwear,399.0,260.41
+P0124,Bags FAS-054,Fashion,Bags,2599.0,1454.07
+P0125,Kids Wear FAS-055,Fashion,Kids Wear,399.0,216.63
+P0126,Men's Wear FAS-056,Fashion,Men's Wear,499.0,268.54
+P0127,Women's Wear FAS-057,Fashion,Women's Wear,1399.0,790.26
+P0128,Footwear FAS-058,Fashion,Footwear,2899.0,1798.16
+P0129,Bags FAS-059,Fashion,Bags,499.0,267.9
+P0130,Kids Wear FAS-060,Fashion,Kids Wear,699.0,336.15
+P0131,Men's Wear FAS-061,Fashion,Men's Wear,2199.0,1344.37
+P0132,Women's Wear FAS-062,Fashion,Women's Wear,3699.0,1906.64
+P0133,Footwear FAS-063,Fashion,Footwear,1099.0,618.89
+P0134,Bags FAS-064,Fashion,Bags,399.0,220.43
+P0135,Kids Wear FAS-065,Fashion,Kids Wear,299.0,177.04
+P0136,Men's Wear FAS-066,Fashion,Men's Wear,499.0,281.13
+P0137,Women's Wear FAS-067,Fashion,Women's Wear,399.0,198.7
+P0138,Footwear FAS-068,Fashion,Footwear,1699.0,894.85
+P0139,Bags FAS-069,Fashion,Bags,399.0,191.8
+P0140,Kids Wear FAS-070,Fashion,Kids Wear,1099.0,552.69
+P0141,Men's Wear FAS-071,Fashion,Men's Wear,1799.0,957.85
+P0142,Women's Wear FAS-072,Fashion,Women's Wear,1299.0,623.84
+P0143,Footwear FAS-073,Fashion,Footwear,499.0,265.69
+P0144,Bags FAS-074,Fashion,Bags,2399.0,1240.0
+P0145,Kids Wear FAS-075,Fashion,Kids Wear,1899.0,1066.98
+P0146,Men's Wear FAS-076,Fashion,Men's Wear,1999.0,1094.13
+P0147,Women's Wear FAS-077,Fashion,Women's Wear,399.0,230.58
+P0148,Footwear FAS-078,Fashion,Footwear,399.0,203.66
+P0149,Bags FAS-079,Fashion,Bags,3299.0,1969.94
+P0150,Kids Wear FAS-080,Fashion,Kids Wear,799.0,414.45
+P0151,Men's Wear FAS-081,Fashion,Men's Wear,699.0,389.78
+P0152,Women's Wear FAS-082,Fashion,Women's Wear,1099.0,552.96
+P0153,Footwear FAS-083,Fashion,Footwear,1699.0,883.42
+P0154,Bags FAS-084,Fashion,Bags,3599.0,1717.35
+P0155,Kids Wear FAS-085,Fashion,Kids Wear,599.0,311.94
+P0156,Men's Wear FAS-086,Fashion,Men's Wear,3299.0,2021.9
+P0157,Women's Wear FAS-087,Fashion,Women's Wear,299.0,165.25
+P0158,Footwear FAS-088,Fashion,Footwear,1299.0,775.35
+P0159,Bags FAS-089,Fashion,Bags,1499.0,855.53
+P0160,Kids Wear FAS-090,Fashion,Kids Wear,399.0,195.33
+P0161,Men's Wear FAS-091,Fashion,Men's Wear,399.0,209.27
+P0162,Women's Wear FAS-092,Fashion,Women's Wear,899.0,519.58
+P0163,Footwear FAS-093,Fashion,Footwear,3699.0,2184.44
+P0164,Bags FAS-094,Fashion,Bags,1399.0,767.62
+P0165,Kids Wear FAS-095,Fashion,Kids Wear,3399.0,2034.85
+P0166,Men's Wear FAS-096,Fashion,Men's Wear,2399.0,1383.85
+P0167,Women's Wear FAS-097,Fashion,Women's Wear,999.0,536.98
+P0168,Footwear FAS-098,Fashion,Footwear,2299.0,1158.21
+P0169,Bags FAS-099,Fashion,Bags,299.0,157.17
+P0170,Kids Wear FAS-100,Fashion,Kids Wear,399.0,256.02
+P0171,Men's Wear FAS-101,Fashion,Men's Wear,2599.0,1397.81
+P0172,Women's Wear FAS-102,Fashion,Women's Wear,2399.0,1312.54
+P0173,Footwear FAS-103,Fashion,Footwear,499.0,266.19
+P0174,Bags FAS-104,Fashion,Bags,1199.0,581.94
+P0175,Kids Wear FAS-105,Fashion,Kids Wear,1399.0,884.91
+P0176,Men's Wear FAS-106,Fashion,Men's Wear,2799.0,1605.63
+P0177,Women's Wear FAS-107,Fashion,Women's Wear,1399.0,736.38
+P0178,Footwear FAS-108,Fashion,Footwear,899.0,551.32
+P0179,Bags FAS-109,Fashion,Bags,799.0,392.28
+P0180,Kids Wear FAS-110,Fashion,Kids Wear,899.0,481.2
+P0181,Cookware HOM-001,Home & Kitchen,Cookware,999.0,730.05
+P0182,Appliances HOM-002,Home & Kitchen,Appliances,4099.0,2647.37
+P0183,Decor HOM-003,Home & Kitchen,Decor,2799.0,1948.99
+P0184,Furnishing HOM-004,Home & Kitchen,Furnishing,699.0,512.71
+P0185,Storage HOM-005,Home & Kitchen,Storage,6699.0,4848.58
+P0186,Cookware HOM-006,Home & Kitchen,Cookware,3899.0,2960.2
+P0187,Appliances HOM-007,Home & Kitchen,Appliances,599.0,440.58
+P0188,Decor HOM-008,Home & Kitchen,Decor,799.0,570.74
+P0189,Furnishing HOM-009,Home & Kitchen,Furnishing,699.0,466.83
+P0190,Storage HOM-010,Home & Kitchen,Storage,399.0,251.84
+P0191,Cookware HOM-011,Home & Kitchen,Cookware,399.0,301.36
+P0192,Appliances HOM-012,Home & Kitchen,Appliances,7799.0,5336.75
+P0193,Decor HOM-013,Home & Kitchen,Decor,1099.0,815.04
+P0194,Furnishing HOM-014,Home & Kitchen,Furnishing,899.0,612.23
+P0195,Storage HOM-015,Home & Kitchen,Storage,3499.0,2467.65
+P0196,Cookware HOM-016,Home & Kitchen,Cookware,1699.0,1313.73
+P0197,Appliances HOM-017,Home & Kitchen,Appliances,7799.0,5169.71
+P0198,Decor HOM-018,Home & Kitchen,Decor,4199.0,3040.92
+P0199,Furnishing HOM-019,Home & Kitchen,Furnishing,1299.0,937.04
+P0200,Storage HOM-020,Home & Kitchen,Storage,899.0,667.77
+P0201,Cookware HOM-021,Home & Kitchen,Cookware,9499.0,6897.9
+P0202,Appliances HOM-022,Home & Kitchen,Appliances,3299.0,2252.84
+P0203,Decor HOM-023,Home & Kitchen,Decor,8299.0,5872.12
+P0204,Furnishing HOM-024,Home & Kitchen,Furnishing,299.0,205.37
+P0205,Storage HOM-025,Home & Kitchen,Storage,5599.0,3838.24
+P0206,Cookware HOM-026,Home & Kitchen,Cookware,2399.0,1552.57
+P0207,Appliances HOM-027,Home & Kitchen,Appliances,299.0,213.4
+P0208,Decor HOM-028,Home & Kitchen,Decor,1999.0,1517.39
+P0209,Furnishing HOM-029,Home & Kitchen,Furnishing,2899.0,1905.54
+P0210,Storage HOM-030,Home & Kitchen,Storage,199.0,141.94
+P0211,Cookware HOM-031,Home & Kitchen,Cookware,1199.0,785.84
+P0212,Appliances HOM-032,Home & Kitchen,Appliances,4999.0,3422.64
+P0213,Decor HOM-033,Home & Kitchen,Decor,599.0,422.44
+P0214,Furnishing HOM-034,Home & Kitchen,Furnishing,1199.0,822.57
+P0215,Storage HOM-035,Home & Kitchen,Storage,1099.0,683.53
+P0216,Cookware HOM-036,Home & Kitchen,Cookware,599.0,369.54
+P0217,Appliances HOM-037,Home & Kitchen,Appliances,7299.0,5089.04
+P0218,Decor HOM-038,Home & Kitchen,Decor,4199.0,2912.39
+P0219,Furnishing HOM-039,Home & Kitchen,Furnishing,299.0,196.43
+P0220,Storage HOM-040,Home & Kitchen,Storage,9899.0,7264.15
+P0221,Cookware HOM-041,Home & Kitchen,Cookware,6199.0,4256.71
+P0222,Appliances HOM-042,Home & Kitchen,Appliances,599.0,419.92
+P0223,Decor HOM-043,Home & Kitchen,Decor,5299.0,3642.76
+P0224,Furnishing HOM-044,Home & Kitchen,Furnishing,299.0,219.27
+P0225,Storage HOM-045,Home & Kitchen,Storage,9999.0,7635.06
+P0226,Cookware HOM-046,Home & Kitchen,Cookware,2699.0,2113.1
+P0227,Appliances HOM-047,Home & Kitchen,Appliances,2499.0,1860.99
+P0228,Decor HOM-048,Home & Kitchen,Decor,299.0,214.79
+P0229,Furnishing HOM-049,Home & Kitchen,Furnishing,6699.0,4767.86
+P0230,Storage HOM-050,Home & Kitchen,Storage,199.0,123.88
+P0231,Cookware HOM-051,Home & Kitchen,Cookware,499.0,327.22
+P0232,Appliances HOM-052,Home & Kitchen,Appliances,299.0,220.81
+P0233,Decor HOM-053,Home & Kitchen,Decor,4199.0,2880.9
+P0234,Furnishing HOM-054,Home & Kitchen,Furnishing,399.0,285.8
+P0235,Storage HOM-055,Home & Kitchen,Storage,6999.0,4978.91
+P0236,Cookware HOM-056,Home & Kitchen,Cookware,2599.0,1800.03
+P0237,Appliances HOM-057,Home & Kitchen,Appliances,199.0,134.37
+P0238,Decor HOM-058,Home & Kitchen,Decor,199.0,142.0
+P0239,Furnishing HOM-059,Home & Kitchen,Furnishing,199.0,130.83
+P0240,Storage HOM-060,Home & Kitchen,Storage,2099.0,1565.18
+P0241,Cookware HOM-061,Home & Kitchen,Cookware,4599.0,3218.13
+P0242,Appliances HOM-062,Home & Kitchen,Appliances,499.0,297.45
+P0243,Decor HOM-063,Home & Kitchen,Decor,5499.0,3800.23
+P0244,Furnishing HOM-064,Home & Kitchen,Furnishing,199.0,127.89
+P0245,Storage HOM-065,Home & Kitchen,Storage,4599.0,3202.46
+P0246,Cookware HOM-066,Home & Kitchen,Cookware,7499.0,5075.09
+P0247,Appliances HOM-067,Home & Kitchen,Appliances,4099.0,2878.61
+P0248,Decor HOM-068,Home & Kitchen,Decor,3099.0,2190.42
+P0249,Furnishing HOM-069,Home & Kitchen,Furnishing,5299.0,3874.52
+P0250,Storage HOM-070,Home & Kitchen,Storage,199.0,135.87
+P0251,Skincare BEA-001,Beauty,Skincare,1599.0,833.96
+P0252,Makeup BEA-002,Beauty,Makeup,599.0,272.0
+P0253,Haircare BEA-003,Beauty,Haircare,199.0,118.56
+P0254,Fragrance BEA-004,Beauty,Fragrance,199.0,105.76
+P0255,Skincare BEA-005,Beauty,Skincare,1599.0,907.37
+P0256,Makeup BEA-006,Beauty,Makeup,199.0,106.08
+P0257,Haircare BEA-007,Beauty,Haircare,299.0,146.54
+P0258,Fragrance BEA-008,Beauty,Fragrance,399.0,202.36
+P0259,Skincare BEA-009,Beauty,Skincare,199.0,101.52
+P0260,Makeup BEA-010,Beauty,Makeup,399.0,202.04
+P0261,Haircare BEA-011,Beauty,Haircare,1199.0,589.75
+P0262,Fragrance BEA-012,Beauty,Fragrance,199.0,107.53
+P0263,Skincare BEA-013,Beauty,Skincare,1499.0,707.12
+P0264,Makeup BEA-014,Beauty,Makeup,1699.0,804.47
+P0265,Haircare BEA-015,Beauty,Haircare,399.0,193.35
+P0266,Fragrance BEA-016,Beauty,Fragrance,199.0,95.07
+P0267,Skincare BEA-017,Beauty,Skincare,799.0,390.03
+P0268,Makeup BEA-018,Beauty,Makeup,199.0,83.3
+P0269,Haircare BEA-019,Beauty,Haircare,399.0,200.89
+P0270,Fragrance BEA-020,Beauty,Fragrance,2199.0,1126.51
+P0271,Skincare BEA-021,Beauty,Skincare,2499.0,1324.82
+P0272,Makeup BEA-022,Beauty,Makeup,1299.0,703.14
+P0273,Haircare BEA-023,Beauty,Haircare,399.0,219.36
+P0274,Fragrance BEA-024,Beauty,Fragrance,999.0,535.02
+P0275,Skincare BEA-025,Beauty,Skincare,1099.0,552.61
+P0276,Makeup BEA-026,Beauty,Makeup,399.0,194.16
+P0277,Haircare BEA-027,Beauty,Haircare,899.0,447.66
+P0278,Fragrance BEA-028,Beauty,Fragrance,199.0,105.59
+P0279,Skincare BEA-029,Beauty,Skincare,299.0,138.73
+P0280,Makeup BEA-030,Beauty,Makeup,699.0,328.83
+P0281,Haircare BEA-031,Beauty,Haircare,199.0,100.77
+P0282,Fragrance BEA-032,Beauty,Fragrance,199.0,104.7
+P0283,Skincare BEA-033,Beauty,Skincare,1599.0,764.42
+P0284,Makeup BEA-034,Beauty,Makeup,2399.0,1181.46
+P0285,Haircare BEA-035,Beauty,Haircare,699.0,389.99
+P0286,Fragrance BEA-036,Beauty,Fragrance,1599.0,803.85
+P0287,Skincare BEA-037,Beauty,Skincare,2399.0,1174.36
+P0288,Makeup BEA-038,Beauty,Makeup,199.0,106.66
+P0289,Haircare BEA-039,Beauty,Haircare,499.0,245.71
+P0290,Fragrance BEA-040,Beauty,Fragrance,499.0,278.54
+P0291,Skincare BEA-041,Beauty,Skincare,199.0,88.86
+P0292,Makeup BEA-042,Beauty,Makeup,1299.0,584.66
+P0293,Haircare BEA-043,Beauty,Haircare,499.0,254.54
+P0294,Fragrance BEA-044,Beauty,Fragrance,599.0,290.79
+P0295,Skincare BEA-045,Beauty,Skincare,199.0,118.68
+P0296,Makeup BEA-046,Beauty,Makeup,199.0,108.7
+P0297,Haircare BEA-047,Beauty,Haircare,1899.0,971.82
+P0298,Fragrance BEA-048,Beauty,Fragrance,199.0,108.03
+P0299,Skincare BEA-049,Beauty,Skincare,299.0,140.96
+P0300,Makeup BEA-050,Beauty,Makeup,299.0,125.61
+P0301,Fitness SPO-001,Sports,Fitness,1299.0,910.8
+P0302,Outdoor SPO-002,Sports,Outdoor,1799.0,1333.67
+P0303,Cycling SPO-003,Sports,Cycling,2599.0,1914.07
+P0304,Team Sports SPO-004,Sports,Team Sports,7199.0,4790.89
+P0305,Fitness SPO-005,Sports,Fitness,7599.0,5787.58
+P0306,Outdoor SPO-006,Sports,Outdoor,799.0,652.39
+P0307,Cycling SPO-007,Sports,Cycling,3299.0,2162.7
+P0308,Team Sports SPO-008,Sports,Team Sports,3499.0,2162.48
+P0309,Fitness SPO-009,Sports,Fitness,899.0,661.85
+P0310,Outdoor SPO-010,Sports,Outdoor,399.0,318.19
+P0311,Cycling SPO-011,Sports,Cycling,299.0,218.99
+P0312,Team Sports SPO-012,Sports,Team Sports,3799.0,2778.77
+P0313,Fitness SPO-013,Sports,Fitness,1499.0,1090.67
+P0314,Outdoor SPO-014,Sports,Outdoor,7599.0,5809.71
+P0315,Cycling SPO-015,Sports,Cycling,1399.0,974.85
+P0316,Team Sports SPO-016,Sports,Team Sports,7399.0,5172.05
+P0317,Fitness SPO-017,Sports,Fitness,1199.0,934.95
+P0318,Outdoor SPO-018,Sports,Outdoor,4099.0,2836.64
+P0319,Cycling SPO-019,Sports,Cycling,399.0,254.52
+P0320,Team Sports SPO-020,Sports,Team Sports,1899.0,1354.22
+P0321,Fitness SPO-021,Sports,Fitness,4199.0,3079.94
+P0322,Outdoor SPO-022,Sports,Outdoor,6199.0,4498.49
+P0323,Cycling SPO-023,Sports,Cycling,4499.0,3128.56
+P0324,Team Sports SPO-024,Sports,Team Sports,299.0,235.98
+P0325,Fitness SPO-025,Sports,Fitness,999.0,712.71
+P0326,Outdoor SPO-026,Sports,Outdoor,399.0,293.51
+P0327,Cycling SPO-027,Sports,Cycling,399.0,257.79
+P0328,Team Sports SPO-028,Sports,Team Sports,2799.0,2034.78
+P0329,Fitness SPO-029,Sports,Fitness,3099.0,2024.53
+P0330,Outdoor SPO-030,Sports,Outdoor,3799.0,2903.0
+P0331,Cycling SPO-031,Sports,Cycling,5099.0,3551.5
+P0332,Team Sports SPO-032,Sports,Team Sports,3399.0,2403.85
+P0333,Fitness SPO-033,Sports,Fitness,4199.0,3169.25
+P0334,Outdoor SPO-034,Sports,Outdoor,399.0,284.45
+P0335,Cycling SPO-035,Sports,Cycling,599.0,402.23
+P0336,Team Sports SPO-036,Sports,Team Sports,2299.0,1685.06
+P0337,Fitness SPO-037,Sports,Fitness,4999.0,3937.6
+P0338,Outdoor SPO-038,Sports,Outdoor,299.0,215.49
+P0339,Cycling SPO-039,Sports,Cycling,1599.0,1209.0
+P0340,Team Sports SPO-040,Sports,Team Sports,2799.0,2053.61
+P0341,Fiction BOO-001,Books,Fiction,799.0,647.03
+P0342,Non-Fiction BOO-002,Books,Non-Fiction,199.0,167.41
+P0343,Academic BOO-003,Books,Academic,199.0,159.65
+P0344,Children BOO-004,Books,Children,799.0,605.67
+P0345,Fiction BOO-005,Books,Fiction,299.0,250.87
+P0346,Non-Fiction BOO-006,Books,Non-Fiction,599.0,501.02
+P0347,Academic BOO-007,Books,Academic,399.0,310.29
+P0348,Children BOO-008,Books,Children,399.0,322.74
+P0349,Fiction BOO-009,Books,Fiction,199.0,154.05
+P0350,Non-Fiction BOO-010,Books,Non-Fiction,199.0,159.31
+P0351,Academic BOO-011,Books,Academic,199.0,153.61
+P0352,Children BOO-012,Books,Children,99.0,83.3
+P0353,Fiction BOO-013,Books,Fiction,699.0,559.54
+P0354,Non-Fiction BOO-014,Books,Non-Fiction,199.0,160.88
+P0355,Academic BOO-015,Books,Academic,399.0,338.61
+P0356,Children BOO-016,Books,Children,599.0,516.66
+P0357,Fiction BOO-017,Books,Fiction,599.0,462.77
+P0358,Non-Fiction BOO-018,Books,Non-Fiction,299.0,243.4
+P0359,Academic BOO-019,Books,Academic,299.0,251.43
+P0360,Children BOO-020,Books,Children,999.0,803.04
+P0361,Fiction BOO-021,Books,Fiction,499.0,376.68
+P0362,Non-Fiction BOO-022,Books,Non-Fiction,699.0,622.97
+P0363,Academic BOO-023,Books,Academic,799.0,687.03
+P0364,Children BOO-024,Books,Children,599.0,501.31
+P0365,Fiction BOO-025,Books,Fiction,199.0,147.57
+P0366,Non-Fiction BOO-026,Books,Non-Fiction,399.0,314.69
+P0367,Academic BOO-027,Books,Academic,99.0,76.16
+P0368,Children BOO-028,Books,Children,399.0,337.4
+P0369,Fiction BOO-029,Books,Fiction,899.0,759.46
+P0370,Non-Fiction BOO-030,Books,Non-Fiction,299.0,233.84
+P0371,Academic BOO-031,Books,Academic,299.0,238.5
+P0372,Children BOO-032,Books,Children,99.0,77.03
+P0373,Fiction BOO-033,Books,Fiction,899.0,725.95
+P0374,Non-Fiction BOO-034,Books,Non-Fiction,99.0,78.1
+P0375,Academic BOO-035,Books,Academic,99.0,78.57
+P0376,Children BOO-036,Books,Children,199.0,153.01
+P0377,Fiction BOO-037,Books,Fiction,99.0,76.0
+P0378,Non-Fiction BOO-038,Books,Non-Fiction,299.0,258.57
+P0379,Academic BOO-039,Books,Academic,299.0,266.08
+P0380,Children BOO-040,Books,Children,199.0,151.23
+P0381,Educational TOY-001,Toys,Educational,1099.0,654.6
+P0382,Action Figures TOY-002,Toys,Action Figures,1199.0,767.11
+P0383,Board Games TOY-003,Toys,Board Games,2499.0,1489.34
+P0384,Educational TOY-004,Toys,Educational,199.0,129.25
+P0385,Action Figures TOY-005,Toys,Action Figures,2599.0,1668.27
+P0386,Board Games TOY-006,Toys,Board Games,1299.0,901.17
+P0387,Educational TOY-007,Toys,Educational,299.0,189.6
+P0388,Action Figures TOY-008,Toys,Action Figures,1999.0,1294.52
+P0389,Board Games TOY-009,Toys,Board Games,2599.0,1824.77
+P0390,Educational TOY-010,Toys,Educational,399.0,260.17
+P0391,Action Figures TOY-011,Toys,Action Figures,3099.0,2024.23
+P0392,Board Games TOY-012,Toys,Board Games,799.0,461.9
+P0393,Educational TOY-013,Toys,Educational,1199.0,736.46
+P0394,Action Figures TOY-014,Toys,Action Figures,3799.0,2467.61
+P0395,Board Games TOY-015,Toys,Board Games,599.0,383.39
+P0396,Educational TOY-016,Toys,Educational,2299.0,1490.28
+P0397,Action Figures TOY-017,Toys,Action Figures,499.0,328.4
+P0398,Board Games TOY-018,Toys,Board Games,2199.0,1524.56
+P0399,Educational TOY-019,Toys,Educational,1199.0,786.59
+P0400,Action Figures TOY-020,Toys,Action Figures,399.0,271.26
+P0401,Board Games TOY-021,Toys,Board Games,699.0,489.31
+P0402,Educational TOY-022,Toys,Educational,499.0,314.15
+P0403,Action Figures TOY-023,Toys,Action Figures,299.0,189.67
+P0404,Board Games TOY-024,Toys,Board Games,199.0,143.57
+P0405,Educational TOY-025,Toys,Educational,599.0,392.29
+P0406,Action Figures TOY-026,Toys,Action Figures,199.0,121.42
+P0407,Board Games TOY-027,Toys,Board Games,299.0,181.68
+P0408,Educational TOY-028,Toys,Educational,1799.0,1095.53
+P0409,Action Figures TOY-029,Toys,Action Figures,1699.0,1101.71
+P0410,Board Games TOY-030,Toys,Board Games,1799.0,1230.16
+P0411,Staples GRO-001,Grocery,Staples,299.0,258.17
+P0412,Snacks GRO-002,Grocery,Snacks,199.0,153.99
+P0413,Beverages GRO-003,Grocery,Beverages,399.0,338.58
+P0414,Organic GRO-004,Grocery,Organic,399.0,311.16
+P0415,Staples GRO-005,Grocery,Staples,299.0,255.27
+P0416,Snacks GRO-006,Grocery,Snacks,499.0,421.53
+P0417,Beverages GRO-007,Grocery,Beverages,999.0,834.55
+P0418,Organic GRO-008,Grocery,Organic,199.0,143.85
+P0419,Staples GRO-009,Grocery,Staples,199.0,162.37
+P0420,Snacks GRO-010,Grocery,Snacks,99.0,86.95
+P0421,Beverages GRO-011,Grocery,Beverages,499.0,404.81
+P0422,Organic GRO-012,Grocery,Organic,199.0,172.03
+P0423,Staples GRO-013,Grocery,Staples,199.0,173.05
+P0424,Snacks GRO-014,Grocery,Snacks,99.0,80.55
+P0425,Beverages GRO-015,Grocery,Beverages,699.0,593.28
+P0426,Organic GRO-016,Grocery,Organic,199.0,166.93
+P0427,Staples GRO-017,Grocery,Staples,399.0,338.93
+P0428,Snacks GRO-018,Grocery,Snacks,99.0,82.82
+P0429,Beverages GRO-019,Grocery,Beverages,899.0,748.87
+P0430,Organic GRO-020,Grocery,Organic,99.0,91.82
+P0431,Staples GRO-021,Grocery,Staples,99.0,81.51
+P0432,Snacks GRO-022,Grocery,Snacks,699.0,621.61
+P0433,Beverages GRO-023,Grocery,Beverages,799.0,725.25
+P0434,Organic GRO-024,Grocery,Organic,99.0,84.38
+P0435,Staples GRO-025,Grocery,Staples,199.0,168.48
+P0436,Snacks GRO-026,Grocery,Snacks,399.0,350.22
+P0437,Beverages GRO-027,Grocery,Beverages,699.0,570.91
+P0438,Organic GRO-028,Grocery,Organic,199.0,179.83
+P0439,Staples GRO-029,Grocery,Staples,199.0,172.39
+P0440,Snacks GRO-030,Grocery,Snacks,499.0,435.82
+P0441,Beverages GRO-031,Grocery,Beverages,399.0,339.89
+P0442,Organic GRO-032,Grocery,Organic,499.0,418.58
+P0443,Staples GRO-033,Grocery,Staples,299.0,266.2
+P0444,Snacks GRO-034,Grocery,Snacks,99.0,81.28
+P0445,Beverages GRO-035,Grocery,Beverages,699.0,592.39
+P0446,Organic GRO-036,Grocery,Organic,699.0,647.05
+P0447,Staples GRO-037,Grocery,Staples,499.0,463.24
+P0448,Snacks GRO-038,Grocery,Snacks,99.0,84.2
+P0449,Beverages GRO-039,Grocery,Beverages,99.0,85.03
+P0450,Organic GRO-040,Grocery,Organic,499.0,426.21

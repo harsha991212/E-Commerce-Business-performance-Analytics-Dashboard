@@ -1,0 +1,5 @@
+performance_segment,products,gmv,avg_growth_pct,avg_margin_pct,gmv_pct
+"Cash Cow (high GMV, slowing)",107,50284997.2,-7.58,26.21,22.92
+"Emerging (low GMV, growing)",89,4888243.9,40.87,27.54,2.23
+"Star (high GMV, growing)",118,157361817.35,39.59,19.84,71.71
+"Underperformer (low GMV, declining)",136,6892486.7,-15.01,26.96,3.14

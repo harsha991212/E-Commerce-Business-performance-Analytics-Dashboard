@@ -1,0 +1,2 @@
+total_orders,unique_customers,gmv,net_revenue,gross_profit,aov,cancellation_rate_pct,return_rate_pct,avg_discount_pct,units_sold
+54937,11516,219427545.15,193873281.4,34852443.97,3994.17,6.57,5.24,9.11,118765
